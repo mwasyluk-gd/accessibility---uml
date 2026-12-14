@@ -103,7 +103,8 @@
                     </nav>
                 </div>
 
-                <form class="contact-form">
+                <form class="contact-form" name="contact" method="POST" data-netlify="true">
+                    <input type="hidden" name="form-name" value="contact">
                     <div class="flex gap-18">
                         <div class="flex-1 form-field">
                             <label for="first-name"><span class="text-red">*</span> First Name</label>
@@ -155,7 +156,8 @@
         <section class="newsletter" aria-labelledby="newsletter-title">
             <h2 id="newsletter-title">PlantMe</h2>
             <p>Subscribe to be the first to know about our news and promotions.</p>
-            <form>
+            <form name="newsletter" method="POST" data-netlify="true">
+                <input type="hidden" name="form-name" value="newsletter">
                 <label for="newsletter-email">Email address</label>
                 <input id="newsletter-email" name="email" type="email" autocomplete="email"
                     placeholder="example@gmail.com" required>
