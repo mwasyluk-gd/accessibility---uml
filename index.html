@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore PlantMe and get in touch with our team.">
+    <link rel="stylesheet" href="styles.css">
+    <title>PlantMe | Accessibility &amp; UML</title>
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header">
+        <a class="site-logo" href="#main-content" aria-label="PlantMe home">
+            <img src="assets/plantme-logo.png" alt="" width="24" height="24">
+        </a>
+        <nav class="utility-navigation" aria-label="Utility navigation">
+            <ul>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+                <li><a href="#blog">Blog</a></li>
+                <li><a href="#site-map">Site Map</a></li>
+                <li>
+                    <select id="language" name="language">
+                        <option value="en">Eng</option>
+                    </select>
+                </li>
+            </ul>
+        </nav>
+        <form class="site-search" role="search">
+            <label for="site-search">Search this site</label>
+            <input id="site-search" name="q" type="search" placeholder="Search this site">
+            <button type="submit">Search</button>
+        </form>
+        <label for="language">Language</label>
+    </header>
+    <main id="main-content">
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-copy">
+                <h1 id="hero-title" class="text-primary">Lorem ipsum dolor sit amet</h1>
+                <h2 class="mt-36 text-primary">Lorem ipsum dolor sit amet</h2>
+                <p class="mt-12">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eleifend tincidunt posuere eu
+                    risus cursus. Senectus sed maecenas viverra tempus at. Nulla aliquam ac diam amet, sagittis, ut
+                    ultricies. Urna hendrerit morbi sed gravida. Nulla aliquam ac diam amet, sagittis, ut ultricies.
+                    Urna hendrerit morbi sed gravida. Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                <a class="cta-button bg-primary" href="#contact">Buy Now</a>
+            </div>
+            <div class="hero-image image-container">
+                <img src="assets/89adb1f54b500f1c53ebd4da32f47135ee07fa13.jpg" width="648" height="648"
+                    alt="Close-up of green tropical leaves">
+            </div>
+        </section>
+        <section id="about" class="feature-list" aria-label="About PlantMe">
+            <article class="feature">
+                <img src="assets/89adb1f54b500f1c53ebd4da32f47135ee07fa13.jpg" width="192" height="192"
+                    alt="Green foliage">
+                <div>
+                    <h2>About Us</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eleifend tincidunt posuere eu risus
+                        cursus. Senectus sed maecenas viverra tempus at. Nulla aliquam ac diam amet, sagittis, ut
+                        ultricies.</p>
+                    <a href="#contact">Learn more about us</a>
+                </div>
+            </article>
+            <article class="feature">
+                <img src="assets/89adb1f54b500f1c53ebd4da32f47135ee07fa13.jpg" width="192" height="192"
+                    alt="Green foliage">
+                <div>
+                    <h2>About Our Plants</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eleifend tincidunt posuere eu risus
+                        cursus. Senectus sed maecenas viverra tempus at. Nulla aliquam ac diam amet, sagittis, ut
+                        ultricies.</p>
+                    <a href="#contact">Learn more about our plants</a>
+                </div>
+            </article>
+        </section>
+
+        <section id="contact" class="contact-section" aria-labelledby="contact-title">
+            <div class="contact-container">
+
+                <div class="contact-intro">
+                    <h2 id="contact-title">Contact Us</h2>
+                    <p>Fill up the form and our team will get back to you within 24 hours.</p>
+                    <address>
+                        <ul>
+                            <li><img src="assets/facebook.png" alt=""><a href="tel:+380931523456">+380 93 152 34 56</a>
+                            </li>
+                            <li><img src="assets/facebook.png" alt=""><a
+                                    href="mailto:example@gmail.com">example@gmail.com</a></li>
+                            <li><img src="assets/facebook.png" alt="">Pidmurma 5a, Lviv</li>
+                        </ul>
+                    </address>
+                    <nav class="social-links" aria-label="Social media">
+                        <ul>
+                            <li><a href="https://www.facebook.com/" aria-label="Facebook"><img src="assets/facebook.png"
+                                        alt=""></a></li>
+                            <li><a href="https://www.facebook.com/" aria-label="Facebook"><img src="assets/facebook.png"
+                                        alt=""></a></li>
+                            <li><a href="https://www.facebook.com/" aria-label="Facebook"><img src="assets/facebook.png"
+                                        alt=""></a></li>
+                        </ul>
+                    </nav>
+                </div>
+
+                <form class="contact-form">
+                    <div class="flex gap-18">
+                        <div class="flex-1 form-field">
+                            <label for="first-name"><span class="text-red">*</span> First Name</label>
+                            <input id="first-name" name="first-name" type="text" autocomplete="given-name" required>
+                        </div>
+                        <div class="flex-1 form-field">
+                            <label for="last-name"><span class="text-red">*</span> Last Name</label>
+                            <input id="last-name" name="last-name" type="text" autocomplete="family-name" required>
+                        </div>
+                    </div>
+                    <div class="flex gap-18">
+
+                        <div class="form-field">
+                            <label for="email">Email</label>
+                            <input id="email" name="email" type="email" autocomplete="email"
+                                placeholder="example@gmail.com" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="phone">Phone Number</label>
+                            <input id="phone" name="phone" type="tel" autocomplete="tel"
+                                placeholder="+380 00 000 00 00">
+                        </div>
+                    </div>
+                    <fieldset class="role-options">
+                        <legend>How can we help?</legend>
+                        <label><input type="radio" name="role" value="ui-developer"> UI Developer</label>
+                        <label><input type="radio" name="role" value="ui-ux-designer"> UI/UX Designer</label>
+                        <label><input type="radio" name="role" value="accessibility-expert"> Accessibility
+                            Expert</label>
+                        <label><input type="radio" name="role" value="qa-engineer"> QA Engineer</label>
+                        <label><input type="radio" name="role" value="other"> Other</label>
+                    </fieldset>
+                    <div class="form-field message-field">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Text here..."></textarea>
+                    </div>
+                    <div class="terms-options">
+                        <label><input type="checkbox" name="terms" required> I accept the Terms</label>
+                        <label><input type="checkbox" name="updates"> I would like to receive updates</label>
+                    </div>
+                    <button
+                    id="sendMessage" class="cta-button bg-primary" type="submit">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <section class="newsletter" aria-labelledby="newsletter-title">
+            <h2 id="newsletter-title">PlantMe</h2>
+            <p>Subscribe to be the first to know about our news and promotions.</p>
+            <form>
+                <label for="newsletter-email">Email address</label>
+                <input id="newsletter-email" name="email" type="email" autocomplete="email"
+                    placeholder="example@gmail.com" required>
+                <button class="cta-button bg-primary" type="submit">Subscribe</button>
+            </form>
+        </section>
+        <nav class="footer-navigation" aria-label="Footer navigation">
+            <ul>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+                <li><a href="#blog">Blog</a></li>
+                <li><a href="#site-map">Site Map</a></li>
+            </ul>
+        </nav>
+        <address class="footer-contact">
+            <h2>Contacts</h2>
+            <a href="tel:+380630720121">+38 063 072 0121</a>
+            <a href="mailto:plantme.store@gmail.com">plantme.store@gmail.com</a>
+        </address>
+        <div class="footer-bottom">
+            <small>&copy; 2022 PlantMe. All rights reserved.</small>
+            <nav aria-label="Legal information">
+                <ul>
+                    <li><a href="#privacy">Privacy Policy</a></li>
+                    <li><a href="#terms">Terms of Service</a></li>
+                    <li><a href="#language">Language</a></li>
+                </ul>
+            </nav>
+        </div>
+    </footer>
+</body>
+
+</html>
